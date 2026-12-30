@@ -1,0 +1,33 @@
+{
+  "_설명": "가짜 예약 데이터. day_offset은 '오늘(KST)' 기준 며칠 뒤인지(0=오늘). 로딩 시 실제 날짜로 바뀝니다. 주말에 떨어지는 항목은 무시됩니다.",
+  "reservations": [
+    {"reservation_id": "R-SEED-01", "user_id": "student02", "lab_id": "LAB-1", "day_offset": 1, "start": 14, "duration": 2, "equipment_ids": ["EQ-06"], "purpose": "캡스톤 디자인 시제품 테스트"},
+    {"reservation_id": "R-SEED-02", "user_id": "student03", "lab_id": "LAB-2", "day_offset": 1, "start": 13, "duration": 1, "equipment_ids": ["EQ-01", "EQ-02"], "purpose": "필터 회로 측정"},
+    {"reservation_id": "R-SEED-03", "user_id": "student04", "lab_id": "LAB-3", "day_offset": 2, "start": 10, "duration": 2, "equipment_ids": ["EQ-09"], "purpose": "VLAN 설정 복습"},
+    {"reservation_id": "R-SEED-04", "user_id": "student02", "lab_id": "LAB-2", "day_offset": 3, "start": 9,  "duration": 2, "equipment_ids": ["EQ-01"], "purpose": "오실로스코프 측정 과제"},
+    {"reservation_id": "R-SEED-05", "user_id": "student05", "lab_id": "LAB-1", "day_offset": 0, "start": 15, "duration": 2, "equipment_ids": ["EQ-07"], "purpose": "아두이노 센서 실습"}
+  ],
+  "_history_설명": "Code Interpreter 이용률 계산용 지난 4주 장비 사용 기록(가짜). hours=사용 시간 합계",
+  "usage_history": [
+    {"week": "W-4", "equipment_id": "EQ-01", "hours": 18}, {"week": "W-4", "equipment_id": "EQ-02", "hours": 9},
+    {"week": "W-4", "equipment_id": "EQ-03", "hours": 14}, {"week": "W-4", "equipment_id": "EQ-04", "hours": 7},
+    {"week": "W-4", "equipment_id": "EQ-05", "hours": 4},  {"week": "W-4", "equipment_id": "EQ-06", "hours": 16},
+    {"week": "W-4", "equipment_id": "EQ-07", "hours": 21}, {"week": "W-4", "equipment_id": "EQ-08", "hours": 3},
+    {"week": "W-4", "equipment_id": "EQ-09", "hours": 10}, {"week": "W-4", "equipment_id": "EQ-10", "hours": 2},
+    {"week": "W-3", "equipment_id": "EQ-01", "hours": 22}, {"week": "W-3", "equipment_id": "EQ-02", "hours": 11},
+    {"week": "W-3", "equipment_id": "EQ-03", "hours": 12}, {"week": "W-3", "equipment_id": "EQ-04", "hours": 8},
+    {"week": "W-3", "equipment_id": "EQ-05", "hours": 6},  {"week": "W-3", "equipment_id": "EQ-06", "hours": 14},
+    {"week": "W-3", "equipment_id": "EQ-07", "hours": 19}, {"week": "W-3", "equipment_id": "EQ-08", "hours": 0},
+    {"week": "W-3", "equipment_id": "EQ-09", "hours": 12}, {"week": "W-3", "equipment_id": "EQ-10", "hours": 3},
+    {"week": "W-2", "equipment_id": "EQ-01", "hours": 25}, {"week": "W-2", "equipment_id": "EQ-02", "hours": 10},
+    {"week": "W-2", "equipment_id": "EQ-03", "hours": 15}, {"week": "W-2", "equipment_id": "EQ-04", "hours": 9},
+    {"week": "W-2", "equipment_id": "EQ-05", "hours": 5},  {"week": "W-2", "equipment_id": "EQ-06", "hours": 18},
+    {"week": "W-2", "equipment_id": "EQ-07", "hours": 17}, {"week": "W-2", "equipment_id": "EQ-08", "hours": 0},
+    {"week": "W-2", "equipment_id": "EQ-09", "hours": 9},  {"week": "W-2", "equipment_id": "EQ-10", "hours": 1},
+    {"week": "W-1", "equipment_id": "EQ-01", "hours": 27}, {"week": "W-1", "equipment_id": "EQ-02", "hours": 13},
+    {"week": "W-1", "equipment_id": "EQ-03", "hours": 16}, {"week": "W-1", "equipment_id": "EQ-04", "hours": 6},
+    {"week": "W-1", "equipment_id": "EQ-05", "hours": 7},  {"week": "W-1", "equipment_id": "EQ-06", "hours": 20},
+    {"week": "W-1", "equipment_id": "EQ-07", "hours": 15}, {"week": "W-1", "equipment_id": "EQ-08", "hours": 0},
+    {"week": "W-1", "equipment_id": "EQ-09", "hours": 11}, {"week": "W-1", "equipment_id": "EQ-10", "hours": 2}
+  ]
+}

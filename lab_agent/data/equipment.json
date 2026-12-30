@@ -1,0 +1,15 @@
+{
+  "_설명": "가짜 데이터입니다. 장비 10종.",
+  "equipment": [
+    {"equipment_id": "EQ-01", "name": "디지털 오실로스코프", "category": "계측", "lab_id": "LAB-2", "quantity": 6, "status": "사용가능"},
+    {"equipment_id": "EQ-02", "name": "함수 발생기", "category": "계측", "lab_id": "LAB-2", "quantity": 6, "status": "사용가능"},
+    {"equipment_id": "EQ-03", "name": "디지털 멀티미터", "category": "계측", "lab_id": "LAB-2", "quantity": 12, "status": "사용가능"},
+    {"equipment_id": "EQ-04", "name": "직류 전원 공급기", "category": "전원", "lab_id": "LAB-2", "quantity": 8, "status": "사용가능"},
+    {"equipment_id": "EQ-05", "name": "로직 분석기", "category": "계측", "lab_id": "LAB-1", "quantity": 4, "status": "사용가능"},
+    {"equipment_id": "EQ-06", "name": "라즈베리파이 키트", "category": "임베디드", "lab_id": "LAB-1", "quantity": 15, "status": "사용가능"},
+    {"equipment_id": "EQ-07", "name": "아두이노 키트", "category": "임베디드", "lab_id": "LAB-1", "quantity": 20, "status": "사용가능"},
+    {"equipment_id": "EQ-08", "name": "3D 프린터", "category": "제작", "lab_id": "LAB-1", "quantity": 2, "status": "점검중"},
+    {"equipment_id": "EQ-09", "name": "네트워크 스위치 실습 랙", "category": "네트워크", "lab_id": "LAB-3", "quantity": 5, "status": "사용가능"},
+    {"equipment_id": "EQ-10", "name": "랜 케이블 테스터", "category": "네트워크", "lab_id": "LAB-3", "quantity": 10, "status": "사용가능"}
+  ]
+}

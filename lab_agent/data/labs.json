@@ -1,0 +1,38 @@
+{
+  "_설명": "가짜 데이터입니다. 실제 학과·강의실과 무관합니다.",
+  "operating_hours": {"open": 9, "close": 18, "slot_minutes": 60, "open_weekdays": [0, 1, 2, 3, 4]},
+  "labs": [
+    {
+      "lab_id": "LAB-1",
+      "name": "1번 실습실",
+      "nickname": "임베디드 실습실",
+      "building": "공학관 3층 301호",
+      "capacity": 24
+    },
+    {
+      "lab_id": "LAB-2",
+      "name": "2번 실습실",
+      "nickname": "회로·계측 실습실",
+      "building": "공학관 3층 302호",
+      "capacity": 20
+    },
+    {
+      "lab_id": "LAB-3",
+      "name": "3번 실습실",
+      "nickname": "네트워크 실습실",
+      "building": "공학관 4층 401호",
+      "capacity": 30
+    }
+  ],
+  "_timetable_설명": "정규 수업 시간표(매주 반복). weekday: 0=월 ... 4=금, start/end는 시(hour), end는 미포함",
+  "timetable": [
+    {"lab_id": "LAB-1", "weekday": 0, "start": 9,  "end": 12, "course": "마이크로프로세서 실습"},
+    {"lab_id": "LAB-1", "weekday": 2, "start": 13, "end": 16, "course": "임베디드 시스템"},
+    {"lab_id": "LAB-1", "weekday": 3, "start": 9,  "end": 11, "course": "디지털 논리 실험"},
+    {"lab_id": "LAB-2", "weekday": 0, "start": 13, "end": 15, "course": "회로이론 실험"},
+    {"lab_id": "LAB-2", "weekday": 1, "start": 9,  "end": 12, "course": "전자회로 실험"},
+    {"lab_id": "LAB-2", "weekday": 3, "start": 14, "end": 17, "course": "계측공학"},
+    {"lab_id": "LAB-3", "weekday": 1, "start": 13, "end": 17, "course": "컴퓨터 네트워크 실습"},
+    {"lab_id": "LAB-3", "weekday": 4, "start": 9,  "end": 11, "course": "리눅스 서버 관리"}
+  ]
+}
