@@ -1,0 +1,19 @@
+[
+  {
+    "question": "이번 주 토요일에 3번 실습실 비었어?",
+    "tools_used": [
+      "get_available_slots",
+      "AssistantReply"
+    ],
+    "reply": {
+      "intent": "check_availability",
+      "answer": "3번 실습실은 토요일에 운영하지 않습니다. 실습실은 평일(월~금)만 09:00~18:00에 운영됩니다. 평일에 예약하고 싶으시면 말씀해주세요!",
+      "available": false,
+      "suggestions": [],
+      "equipment_names": [],
+      "reservation_id": null,
+      "mail_sent_to": [],
+      "needs_confirmation": false
+    }
+  }
+]
